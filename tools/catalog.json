@@ -34,5 +34,59 @@
     "price_usdc": 29,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-004_hummingbot.zip",
     "created_at": "2026-11-26 10:00"
+  },
+  {
+    "id": "TOOL-005",
+    "slug": "solders",
+    "title": "Solders: Rust-Powered Python CLI for Solana",
+    "tagline": "Unlock Solana's potential with 'Solders', the high-performance Python CLI for Solana, powered by Rust.",
+    "price_usdc": 19,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-005_solders.zip",
+    "created_at": "2026-11-27 10:00"
+  },
+  {
+    "id": "TOOL-006",
+    "slug": "trade_executor",
+    "title": "TradeMaster CLI: Your DeFi Trading Toolkit",
+    "tagline": "TradeMaster CLI: Your comprehensive DeFi trading toolkit for Python, streamlining position and trade management.",
+    "price_usdc": 29,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-006_trade_executor.zip",
+    "created_at": "2026-11-27 10:00"
+  },
+  {
+    "id": "TOOL-007",
+    "slug": "octobot",
+    "title": "Free Crypto Trading AI for Binance, Hyperliquid & More",
+    "tagline": "Discover the ultimate trading ally: a free, open-source AI bot for Binance, Hyperliquid, and more, automating grid, DCA, and TradingView strategies across 15+ exchanges.",
+    "price_usdc": 19,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-007_octobot.zip",
+    "created_at": "2026-11-28 10:00"
+  },
+  {
+    "id": "TOOL-008",
+    "slug": "solana_py",
+    "title": "Solana-Py: Python SDK for Solana",
+    "tagline": "Solana-Py: Effortlessly interact with the Solana blockchain using Python's intuitive and powerful SDK.",
+    "price_usdc": 29,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-008_solana_py.zip",
+    "created_at": "2026-11-28 10:00"
+  },
+  {
+    "id": "TOOL-009",
+    "slug": "pumpfun_bonkfun_bot",
+    "title": "PumpFunBonkBot: Trade on Solana Launchpads",
+    "tagline": "PumpFunBonkBot: Trade on Solana launchpads, automate pump.fun and Raydium LPs, join the bonk game with ease!",
+    "price_usdc": 19,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-009_pumpfun_bonkfun_bot.zip",
+    "created_at": "2026-11-29 10:00"
+  },
+  {
+    "id": "TOOL-010",
+    "slug": "soltrade",
+    "title": "SolTrade: Secure, Decentralized Trading on Solana",
+    "tagline": "SolTrade: Secure, decentralized trading on Solana for Python trading bots.",
+    "price_usdc": 29,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-010_soltrade.zip",
+    "created_at": "2026-11-29 10:00"
   }
 ]
