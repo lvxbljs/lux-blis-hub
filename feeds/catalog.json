@@ -2,5 +2,16 @@
   "payout_wallet": "0x91C208C20a46D0Ac52edE3C545456cAD6304c6bA",
   "network": "Base",
   "token": "USDC",
-  "feeds": []
+  "feeds": [
+    {
+      "feed_id": "DATA-002",
+      "slug": "ai_web3_repo_velocity",
+      "title": "AI Agent & Web3 GitHub Repository Velocity Feed",
+      "records": 54,
+      "price_onetime_usdc": 19,
+      "price_monthly_usdc": 39,
+      "zip_file": "DATA-002_ai_web3_repo_velocity_2026-12-01.zip",
+      "updated_utc": "2026-12-01"
+    }
+  ]
 }

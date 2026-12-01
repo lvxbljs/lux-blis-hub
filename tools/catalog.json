@@ -88,5 +88,23 @@
     "price_usdc": 29,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-010_soltrade.zip",
     "created_at": "2026-11-29 10:00"
+  },
+  {
+    "id": "TOOL-011",
+    "slug": "evm_trace",
+    "title": "TraceEVM: Ethereum VM Transaction Tracker",
+    "tagline": "TraceEVM: Your Ethereum VM transaction tracking solution.",
+    "price_usdc": 19,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-011_evm_trace.zip",
+    "created_at": "2026-12-01 10:00"
+  },
+  {
+    "id": "TOOL-012",
+    "slug": "ccxt",
+    "title": "Crypto Connect Hub",
+    "tagline": "Crypto Connect Hub: The ultimate unified trading API for over 100 crypto exchanges and prediction markets, supporting JavaScript/TypeScript/Python/C#/PHP/Go/Java.",
+    "price_usdc": 29,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-012_ccxt.zip",
+    "created_at": "2026-12-01 10:00"
   }
 ]
