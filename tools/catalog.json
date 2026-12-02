@@ -106,5 +106,23 @@
     "price_usdc": 29,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-012_ccxt.zip",
     "created_at": "2026-12-01 10:00"
+  },
+  {
+    "id": "TOOL-013",
+    "slug": "vyper",
+    "title": "Solidity for Python: Vyper on the CLI",
+    "tagline": "Transform your Python code into efficient EVM-compatible smart contracts with Solidity for Python: Vyper on the CLI - the ultimate Pythonic smart contract language for the blockchain.",
+    "price_usdc": 19,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-013_vyper.zip",
+    "created_at": "2026-12-02 10:00"
+  },
+  {
+    "id": "TOOL-014",
+    "slug": "ethereum_etl",
+    "title": "BlockChainPro: The Ultimate Ethereum Data ETL CLI Tool",
+    "tagline": "Effortlessly automate Ethereum data extraction, transformation, and loading with BlockChainPro: The Ultimate Ethereum Data ETL CLI Tool for Python.",
+    "price_usdc": 29,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-014_ethereum_etl.zip",
+    "created_at": "2026-12-02 10:00"
   }
 ]
