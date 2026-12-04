@@ -124,5 +124,23 @@
     "price_usdc": 29,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-014_ethereum_etl.zip",
     "created_at": "2026-12-02 10:00"
+  },
+  {
+    "id": "TOOL-015",
+    "slug": "brownie",
+    "title": "Brownie: The Smart Contract Development Framework for Ethereum",
+    "tagline": "Build, test, and deploy Ethereum smart contracts with ease using Brownie, the Python-based framework designed for developers.",
+    "price_usdc": 19,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-015_brownie.zip",
+    "created_at": "2026-12-04 10:00"
+  },
+  {
+    "id": "TOOL-016",
+    "slug": "py_evm",
+    "title": "PyEVM: Ethereum's VM in Python",
+    "tagline": "PyEVM: Experience Ethereum's Virtual Machine in Python with ease!",
+    "price_usdc": 29,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-016_py_evm.zip",
+    "created_at": "2026-12-04 10:00"
   }
 ]
