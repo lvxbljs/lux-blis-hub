@@ -142,5 +142,23 @@
     "price_usdc": 29,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-016_py_evm.zip",
     "created_at": "2026-12-04 10:00"
+  },
+  {
+    "id": "TOOL-017",
+    "slug": "quicknode_async_onchain_moni",
+    "title": "Quicknode Async Monitor: Real-time EVM Insights for Developers",
+    "tagline": "Quicknode Async Monitor: Real-time EVM insights for developers with high-throughput async EVM block, gas, and whale transfer monitoring built for Quicknode RPC & Streams.",
+    "price_usdc": 19,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-017_quicknode_async_onchain_moni.zip",
+    "created_at": "2026-12-19 17:05"
+  },
+  {
+    "id": "TOOL-018",
+    "slug": "pumpgrok",
+    "title": "Trade Crypto, Earn Memecoins with PumpGrok",
+    "tagline": "Trade crypto, earn memecoins with PumpGrok - your ultimate memecoin & crypto trading desk for the Grok Bot.",
+    "price_usdc": 29,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-018_pumpgrok.zip",
+    "created_at": "2026-12-19 17:05"
   }
 ]
