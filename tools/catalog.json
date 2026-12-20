@@ -160,5 +160,23 @@
     "price_usdc": 29,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-018_pumpgrok.zip",
     "created_at": "2026-12-19 17:05"
+  },
+  {
+    "id": "TOOL-019",
+    "slug": "qtrade_agent_services",
+    "title": "QTrade Risk Market Analytics CLI",
+    "tagline": "Empower AI agents with QTrade Risk Market Analytics CLI\u2014real\u2011time Web3 risk checks, crypto signals, DeFi analytics, and Python/JavaScript snippets, all via x402 payments.",
+    "price_usdc": 19,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-019_qtrade_agent_services.zip",
+    "created_at": "2026-12-20 10:00"
+  },
+  {
+    "id": "TOOL-020",
+    "slug": "voting_system",
+    "title": "Secure Decentralized Voting CLI Tool",
+    "tagline": "Secure Decentralized Voting CLI Tool enables blockchain-based e-voting using Flask, Solidity smart contracts, Ethereum Web3, and MetaMask.",
+    "price_usdc": 29,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-020_voting_system.zip",
+    "created_at": "2026-12-20 10:00"
   }
 ]
