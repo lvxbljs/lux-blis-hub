@@ -196,5 +196,23 @@
     "price_usdc": 29,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-022_mindees_blockchain.zip",
     "created_at": "2026-12-21 10:00"
+  },
+  {
+    "id": "TOOL-023",
+    "slug": "web3_utils_py",
+    "title": "Web3 Tools CLI \ud83d\udee0\ufe0f",
+    "tagline": "Web3 Tools CLI \ud83d\udee0\ufe0f - Stakefish's Python library for decentralized web utilities.",
+    "price_usdc": 19,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-023_web3_utils_py.zip",
+    "created_at": "2026-12-21 14:24"
+  },
+  {
+    "id": "TOOL-024",
+    "slug": "dex_onchain_mcp_server",
+    "title": "Zero-API-key DEX Liquidity & EVM Telemetry Server",
+    "tagline": "Zero-API-key DEX Liquidity & EVM Telemetry Server in Python offers real-time DEX liquidity and EVM telemetry with Zero-API-key Model Context Protocol.",
+    "price_usdc": 29,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-024_dex_onchain_mcp_server.zip",
+    "created_at": "2026-12-21 14:24"
   }
 ]
