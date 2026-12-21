@@ -1,0 +1,58 @@
+{
+  "edge_id": "EDGE-20261221",
+  "updated_utc": "2026-12-21",
+  "markets_tracked": 12,
+  "pools_tracked": 10,
+  "sample_markets": [
+    {
+      "question": "Spread: Chiefs (-10.5)",
+      "yes_pct": 49.5,
+      "no_pct": 50.5,
+      "volume_24h_usd": 613370.99,
+      "liquidity_usd": 1506754.74,
+      "slug": "nfl-ne-kc-2026-12-22-spread-home-10pt5"
+    },
+    {
+      "question": "Will Chelsea FC win on 2026-12-21?",
+      "yes_pct": 46.5,
+      "no_pct": 53.5,
+      "volume_24h_usd": 404360.45,
+      "liquidity_usd": 640661.94,
+      "slug": "epl-che-ast-2026-12-21-che"
+    },
+    {
+      "question": "Spread: Chiefs (-9.5)",
+      "yes_pct": 54.5,
+      "no_pct": 45.5,
+      "volume_24h_usd": 315814.2,
+      "liquidity_usd": 536182.86,
+      "slug": "nfl-ne-kc-2026-12-22-spread-home-9pt5"
+    }
+  ],
+  "sample_pools": [
+    {
+      "chain": "Ethereum",
+      "project": "brix",
+      "symbol": "WITRY",
+      "tvl_usd": 1806495.0,
+      "apy_pct": 40.26,
+      "apy_base": 40.26
+    },
+    {
+      "chain": "Ethereum",
+      "project": "ember",
+      "symbol": "USDC",
+      "tvl_usd": 1898831.0,
+      "apy_pct": 39.71,
+      "apy_base": 39.71
+    },
+    {
+      "chain": "Ethereum",
+      "project": "yearn-finance",
+      "symbol": "YBOLD",
+      "tvl_usd": 8994993.0,
+      "apy_pct": 39.16,
+      "apy_base": 39.16
+    }
+  ]
+}
