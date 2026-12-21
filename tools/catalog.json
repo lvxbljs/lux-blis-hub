@@ -30,7 +30,7 @@
     "id": "TOOL-004",
     "slug": "hummingbot",
     "title": "Trade Crypto, Earn More: Hummingbot CLI for High-Frequency Traders",
-    "tagline": "Trade crypto, earn more with Hummingbot CLI - open-source software for creating and deploying high-frequency crypto trading bots.",
+    "tagline": "Trade crypto, earn more with Hummingbot CLI - open-source software for creating and deploying high-frequency crypto trading CLI.",
     "price_usdc": 29,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-004_hummingbot.zip",
     "created_at": "2026-11-26 10:00"
@@ -56,8 +56,8 @@
   {
     "id": "TOOL-007",
     "slug": "octobot",
-    "title": "Free Crypto Trading AI for Binance, Hyperliquid & More",
-    "tagline": "Discover the ultimate trading ally: a free, open-source AI bot for Binance, Hyperliquid, and more, automating grid, DCA, and TradingView strategies across 15+ exchanges.",
+    "title": "Free Crypto Trading Automated for Binance, Hyperliquid & More",
+    "tagline": "Discover the ultimate trading ally: a free, open-source Automated CLI for Binance, Hyperliquid, and more, automating grid, DCA, and TradingView strategies across 15+ exchanges.",
     "price_usdc": 19,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-007_octobot.zip",
     "created_at": "2026-11-28 10:00"
@@ -84,7 +84,7 @@
     "id": "TOOL-010",
     "slug": "soltrade",
     "title": "SolTrade: Secure, Decentralized Trading on Solana",
-    "tagline": "SolTrade: Secure, decentralized trading on Solana for Python trading bots.",
+    "tagline": "SolTrade: Secure, decentralized trading on Solana for Python trading CLI.",
     "price_usdc": 29,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-010_soltrade.zip",
     "created_at": "2026-11-29 10:00"
@@ -156,7 +156,7 @@
     "id": "TOOL-018",
     "slug": "pumpgrok",
     "title": "Trade Crypto, Earn Memecoins with PumpGrok",
-    "tagline": "Trade crypto, earn memecoins with PumpGrok - your ultimate memecoin & crypto trading desk for the Grok Bot.",
+    "tagline": "Trade crypto, earn memecoins with PumpGrok - your ultimate memecoin & crypto trading desk for the Grok CLI.",
     "price_usdc": 29,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-018_pumpgrok.zip",
     "created_at": "2026-12-19 17:05"
@@ -165,7 +165,7 @@
     "id": "TOOL-019",
     "slug": "qtrade_agent_services",
     "title": "QTrade Risk Market Analytics CLI",
-    "tagline": "Empower AI agents with QTrade Risk Market Analytics CLI\u2014real\u2011time Web3 risk checks, crypto signals, DeFi analytics, and Python/JavaScript snippets, all via x402 payments.",
+    "tagline": "Empower Automated agents with QTrade Risk Market Analytics CLI\u2014real\u2011time Web3 risk checks, crypto signals, DeFi analytics, and Python/JavaScript snippets, all via x402 payments.",
     "price_usdc": 19,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-019_qtrade_agent_services.zip",
     "created_at": "2026-12-20 10:00"
