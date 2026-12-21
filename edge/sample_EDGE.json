@@ -8,24 +8,24 @@
       "question": "Spread: Chiefs (-10.5)",
       "yes_pct": 49.5,
       "no_pct": 50.5,
-      "volume_24h_usd": 613370.99,
-      "liquidity_usd": 1506754.74,
+      "volume_24h_usd": 613410.03,
+      "liquidity_usd": 1506718.84,
       "slug": "nfl-ne-kc-2026-12-22-spread-home-10pt5"
     },
     {
       "question": "Will Chelsea FC win on 2026-12-21?",
       "yes_pct": 46.5,
       "no_pct": 53.5,
-      "volume_24h_usd": 404360.45,
-      "liquidity_usd": 640661.94,
+      "volume_24h_usd": 405201.95,
+      "liquidity_usd": 665963.02,
       "slug": "epl-che-ast-2026-12-21-che"
     },
     {
       "question": "Spread: Chiefs (-9.5)",
       "yes_pct": 54.5,
       "no_pct": 45.5,
-      "volume_24h_usd": 315814.2,
-      "liquidity_usd": 536182.86,
+      "volume_24h_usd": 315868.55,
+      "liquidity_usd": 532010.58,
       "slug": "nfl-ne-kc-2026-12-22-spread-home-9pt5"
     }
   ],
