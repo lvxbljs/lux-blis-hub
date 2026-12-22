@@ -214,5 +214,14 @@
     "price_usdc": 29,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-024_dex_onchain_mcp_server.zip",
     "created_at": "2026-12-21 14:24"
+  },
+  {
+    "id": "TOOL-025",
+    "slug": "soltail_guard",
+    "title": "Soltail-Guard: Solana Token Analysis CLI",
+    "tagline": "Effortlessly analyze Solana long-tail tokens with Soltail-Guard: Solana Token Analysis CLI, leveraging CLI for deterministic due-diligence and risk-forensics, powered by CoinGecko API.",
+    "price_usdc": 19,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-025_soltail_guard.zip",
+    "created_at": "2026-12-22 10:00"
   }
 ]
