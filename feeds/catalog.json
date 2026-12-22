@@ -8,8 +8,8 @@
       "slug": "defi_tvl_velocity",
       "title": "DeFi Protocol TVL & 7d Momentum Feed",
       "records": 100,
-      "historical_rows": 2000,
-      "historical_days": 20,
+      "historical_rows": 2100,
+      "historical_days": 21,
       "columns": [
         "snapshot_utc",
         "name",
@@ -24,16 +24,16 @@
       "sample_csv": "sample_DATA-001.csv",
       "price_onetime_usdc": 29,
       "price_monthly_usdc": 49,
-      "zip_file": "DATA-001_defi_tvl_velocity_2026-12-21.zip",
-      "updated_utc": "2026-12-21"
+      "zip_file": "DATA-001_defi_tvl_velocity_2026-12-22.zip",
+      "updated_utc": "2026-12-22"
     },
     {
       "feed_id": "DATA-002",
       "slug": "ai_web3_repo_velocity",
       "title": "AI Agent & Web3 GitHub Repository Velocity Feed",
       "records": 54,
-      "historical_rows": 964,
-      "historical_days": 19,
+      "historical_rows": 1018,
+      "historical_days": 20,
       "columns": [
         "snapshot_utc",
         "repo",
@@ -48,16 +48,16 @@
       "sample_csv": "sample_DATA-002.csv",
       "price_onetime_usdc": 19,
       "price_monthly_usdc": 39,
-      "zip_file": "DATA-002_ai_web3_repo_velocity_2026-12-21.zip",
-      "updated_utc": "2026-12-21"
+      "zip_file": "DATA-002_ai_web3_repo_velocity_2026-12-22.zip",
+      "updated_utc": "2026-12-22"
     },
     {
       "feed_id": "DATA-003",
       "slug": "active_bounty_scopes",
       "title": "Verified Paid Bug Bounty & Wildcard Scope Feed",
       "records": 140,
-      "historical_rows": 2180,
-      "historical_days": 18,
+      "historical_rows": 2320,
+      "historical_days": 19,
       "columns": [
         "snapshot_utc",
         "platform",
@@ -71,8 +71,8 @@
       "sample_csv": "sample_DATA-003.csv",
       "price_onetime_usdc": 29,
       "price_monthly_usdc": 59,
-      "zip_file": "DATA-003_active_bounty_scopes_2026-12-21.zip",
-      "updated_utc": "2026-12-21"
+      "zip_file": "DATA-003_active_bounty_scopes_2026-12-22.zip",
+      "updated_utc": "2026-12-22"
     }
   ]
 }

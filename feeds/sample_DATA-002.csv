@@ -1,6 +1,6 @@
 snapshot_utc,repo,language,stars,forks,open_issues,pushed_at,description,html_url
-2026-12-21,NousResearch/hermes-agent,Python,275114,62907,58047,2026-12-21T16:06:03Z,The agent that grows with you,https://github.com/NousResearch/hermes-agent
-2026-12-21,career-ops-hq/career-ops,JavaScript,89835,16281,719,2026-12-21T15:58:08Z,"Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV,",https://github.com/career-ops-hq/career-ops
-2026-12-21,can1357/oh-my-pi,TypeScript,41659,4984,2178,2026-12-21T15:58:27Z,⌥ Coding agent with the IDE wired in. Built by Stencil Labs.,https://github.com/can1357/oh-my-pi
-2026-12-21,trycua/cua,Rust,36674,2789,1793,2026-12-21T16:04:51Z,"Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",https://github.com/trycua/cua
-2026-12-21,QwenLM/qwen-code,TypeScript,31511,3674,2622,2026-12-21T16:05:57Z,"Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",https://github.com/QwenLM/qwen-code
+2026-12-22,NousResearch/hermes-agent,Python,275304,62978,58257,2026-12-22T06:57:34Z,The agent that grows with you,https://github.com/NousResearch/hermes-agent
+2026-12-22,HKUDS/nanobot,Python,50925,8842,643,2026-12-22T06:33:22Z,Your lightweight open-source personal agent.,https://github.com/HKUDS/nanobot
+2026-12-22,CopilotKit/CopilotKit,TypeScript,39368,4922,480,2026-12-22T06:38:26Z,"The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",https://github.com/CopilotKit/CopilotKit
+2026-12-22,trycua/cua,Rust,36740,2793,1719,2026-12-22T06:59:17Z,"Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",https://github.com/trycua/cua
+2026-12-22,feder-cr/Jobs_Applier_AI_Agent,Python,32918,4800,2,2026-12-22T06:52:59Z,"AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.",https://github.com/feder-cr/Jobs_Applier_AI_Agent
