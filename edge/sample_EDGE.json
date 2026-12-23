@@ -1,58 +1,58 @@
 {
-  "edge_id": "EDGE-20261222",
-  "updated_utc": "2026-12-22",
+  "edge_id": "EDGE-20261223",
+  "updated_utc": "2026-12-23",
   "markets_tracked": 12,
   "pools_tracked": 10,
   "sample_markets": [
     {
       "question": "Boxing: Jake Paul vs. C\u00e9dric Doumb\u00e9",
-      "yes_pct": 68.5,
-      "no_pct": 31.5,
-      "volume_24h_usd": 450965.74,
-      "liquidity_usd": 184484.21,
+      "yes_pct": 69.5,
+      "no_pct": 30.5,
+      "volume_24h_usd": 423661.97,
+      "liquidity_usd": 260494.17,
       "slug": "boxing-jake-paul-vs-cedric-doumbe"
     },
     {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "yes_pct": 14.5,
-      "no_pct": 85.5,
-      "volume_24h_usd": 249836.98,
-      "liquidity_usd": 1108080.23,
-      "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
+      "question": "US x Iran effective ceasefire continues through December 25, 2026?",
+      "yes_pct": 91.0,
+      "no_pct": 9.0,
+      "volume_24h_usd": 258867.97,
+      "liquidity_usd": 19922.49,
+      "slug": "us-x-iran-effective-ceasefire-continues-through-december-25-20261130"
     },
     {
-      "question": "Will Thinking Machines Lab be acquired or acquihired before 2028?",
-      "yes_pct": 13.5,
-      "no_pct": 86.5,
-      "volume_24h_usd": 224815.73,
-      "liquidity_usd": 14999.7,
-      "slug": "will-thinking-machines-lab-be-acquired-or-acquihired-before-2028"
+      "question": "Will Variational launch a token by December 31, 2026?",
+      "yes_pct": 29.5,
+      "no_pct": 70.5,
+      "volume_24h_usd": 196357.96,
+      "liquidity_usd": 25650.33,
+      "slug": "will-variational-launch-a-token-by-december-31-2026-577-621"
     }
   ],
   "sample_pools": [
     {
       "chain": "Ethereum",
-      "project": "ensuro",
-      "symbol": "USDC",
-      "tvl_usd": 1378877.0,
-      "apy_pct": 48.64,
-      "apy_base": 48.64
-    },
-    {
-      "chain": "Ethereum",
       "project": "brix",
       "symbol": "WITRY",
-      "tvl_usd": 1805740.0,
-      "apy_pct": 40.26,
-      "apy_base": 40.26
+      "tvl_usd": 1806383.0,
+      "apy_pct": 40.93,
+      "apy_base": 40.93
     },
     {
       "chain": "Ethereum",
       "project": "ember",
       "symbol": "USDC",
-      "tvl_usd": 1898831.0,
+      "tvl_usd": 1898745.0,
       "apy_pct": 39.71,
       "apy_base": 39.71
+    },
+    {
+      "chain": "Ethereum",
+      "project": "yearn-finance",
+      "symbol": "YBOLD",
+      "tvl_usd": 9532611.0,
+      "apy_pct": 37.85,
+      "apy_base": 37.85
     }
   ]
 }
