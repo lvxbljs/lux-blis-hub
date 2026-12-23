@@ -223,5 +223,23 @@
     "price_usdc": 19,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-025_soltail_guard.zip",
     "created_at": "2026-12-22 10:00"
+  },
+  {
+    "id": "TOOL-026",
+    "slug": "traceintel",
+    "title": "Token Approval Diff Revocation Advisor",
+    "tagline": "Reconstructs old token approvals, compares them with live on-chain state, and recommends whether to revoke, solving what changed after approval.",
+    "price_usdc": 29,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-026_traceintel.zip",
+    "created_at": "2026-12-23 10:00"
+  },
+  {
+    "id": "TOOL-027",
+    "slug": "solvitals",
+    "title": "Solvitals: Solana Ecosystem Health Dashboard",
+    "tagline": "Effortlessly monitor Solana's health with Solvitals: real-time, interactive reports on network status, validators, economics, and tokenized assets.",
+    "price_usdc": 19,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-027_solvitals.zip",
+    "created_at": "2026-12-23 10:00"
   }
 ]
