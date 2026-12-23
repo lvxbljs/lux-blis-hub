@@ -1,6 +1,6 @@
 snapshot_utc,repo,language,stars,forks,open_issues,pushed_at,description,html_url
-2026-12-22,NousResearch/hermes-agent,Python,275304,62978,58257,2026-12-22T06:57:34Z,The agent that grows with you,https://github.com/NousResearch/hermes-agent
-2026-12-22,HKUDS/nanobot,Python,50925,8842,643,2026-12-22T06:33:22Z,Your lightweight open-source personal agent.,https://github.com/HKUDS/nanobot
-2026-12-22,CopilotKit/CopilotKit,TypeScript,39368,4922,480,2026-12-22T06:38:26Z,"The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",https://github.com/CopilotKit/CopilotKit
-2026-12-22,trycua/cua,Rust,36740,2793,1719,2026-12-22T06:59:17Z,"Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",https://github.com/trycua/cua
-2026-12-22,feder-cr/Jobs_Applier_AI_Agent,Python,32918,4800,2,2026-12-22T06:52:59Z,"AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.",https://github.com/feder-cr/Jobs_Applier_AI_Agent
+2026-12-23,NousResearch/hermes-agent,Python,275565,63061,58278,2026-12-23T06:54:18Z,The agent that grows with you,https://github.com/NousResearch/hermes-agent
+2026-12-23,ccch1mneyyy/dsh-Go,Dart,70865,2663,2004,2026-12-23T06:49:59Z,dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。,https://github.com/ccch1mneyyy/dsh-Go
+2026-12-23,can1357/oh-my-pi,TypeScript,41834,5012,2183,2026-12-23T06:49:32Z,⌥ Coding agent with the IDE wired in. Built by Stencil Labs.,https://github.com/can1357/oh-my-pi
+2026-12-23,trycua/cua,Rust,36855,2793,1624,2026-12-23T06:58:05Z,"Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",https://github.com/trycua/cua
+2026-12-23,hummingbot/hummingbot,Python,21855,5242,207,2026-12-23T06:14:16Z,Open source software that helps you create and deploy high-frequency crypto trading bots,https://github.com/hummingbot/hummingbot
