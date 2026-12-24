@@ -241,5 +241,14 @@
     "price_usdc": 19,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-027_solvitals.zip",
     "created_at": "2026-12-23 10:00"
+  },
+  {
+    "id": "TOOL-028",
+    "slug": "sosovalue_developer_skills",
+    "title": "Web3 Market Data Pipeline CLI",
+    "tagline": "Web3 Market Data Pipeline CLI brings SoSoValue's open-source Agent Skills and practical workflows to Go backend engineering, market data pipelines, and Web3 accounting.",
+    "price_usdc": 29,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-028_sosovalue_developer_skills.zip",
+    "created_at": "2026-12-24 10:00"
   }
 ]
