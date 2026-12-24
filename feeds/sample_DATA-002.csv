@@ -1,6 +1,6 @@
 snapshot_utc,repo,language,stars,forks,open_issues,pushed_at,description,html_url
-2026-12-23,NousResearch/hermes-agent,Python,275565,63061,58278,2026-12-23T06:54:18Z,The agent that grows with you,https://github.com/NousResearch/hermes-agent
-2026-12-23,ccch1mneyyy/dsh-Go,Dart,70865,2663,2004,2026-12-23T06:49:59Z,dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。,https://github.com/ccch1mneyyy/dsh-Go
-2026-12-23,can1357/oh-my-pi,TypeScript,41834,5012,2183,2026-12-23T06:49:32Z,⌥ Coding agent with the IDE wired in. Built by Stencil Labs.,https://github.com/can1357/oh-my-pi
-2026-12-23,trycua/cua,Rust,36855,2793,1624,2026-12-23T06:58:05Z,"Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",https://github.com/trycua/cua
-2026-12-23,hummingbot/hummingbot,Python,21855,5242,207,2026-12-23T06:14:16Z,Open source software that helps you create and deploy high-frequency crypto trading bots,https://github.com/hummingbot/hummingbot
+2026-12-24,NousResearch/hermes-agent,Python,275823,63209,58594,2026-12-24T06:57:32Z,The agent that grows with you,https://github.com/NousResearch/hermes-agent
+2026-12-24,HKUDS/nanobot,Python,50963,8849,653,2026-12-24T06:57:15Z,Your lightweight open-source personal agent.,https://github.com/HKUDS/nanobot
+2026-12-24,agentscope-ai/QwenPaw,Python,38703,3383,1325,2026-12-24T06:42:55Z,"Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",https://github.com/agentscope-ai/QwenPaw
+2026-12-24,QwenLM/qwen-code,TypeScript,31549,3656,2659,2026-12-24T06:59:27Z,"Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",https://github.com/QwenLM/qwen-code
+2026-12-24,hummingbot/hummingbot,Python,21866,5240,203,2026-12-23T22:54:21Z,Open source software that helps you create and deploy high-frequency crypto trading bots,https://github.com/hummingbot/hummingbot
