@@ -1,58 +1,58 @@
 {
-  "edge_id": "EDGE-20261223",
-  "updated_utc": "2026-12-23",
+  "edge_id": "EDGE-20261224",
+  "updated_utc": "2026-12-24",
   "markets_tracked": 12,
   "pools_tracked": 10,
   "sample_markets": [
     {
       "question": "Boxing: Jake Paul vs. C\u00e9dric Doumb\u00e9",
-      "yes_pct": 69.5,
-      "no_pct": 30.5,
-      "volume_24h_usd": 423661.97,
-      "liquidity_usd": 260494.17,
+      "yes_pct": 71.5,
+      "no_pct": 28.5,
+      "volume_24h_usd": 775465.48,
+      "liquidity_usd": 1135065.9,
       "slug": "boxing-jake-paul-vs-cedric-doumbe"
     },
     {
-      "question": "US x Iran effective ceasefire continues through December 25, 2026?",
-      "yes_pct": 91.0,
-      "no_pct": 9.0,
-      "volume_24h_usd": 258867.97,
-      "liquidity_usd": 19922.49,
-      "slug": "us-x-iran-effective-ceasefire-continues-through-december-25-20261130"
+      "question": "Will Variational launch a token by December 31, 2026?",
+      "yes_pct": 38.3,
+      "no_pct": 61.7,
+      "volume_24h_usd": 370723.5,
+      "liquidity_usd": 34946.16,
+      "slug": "will-variational-launch-a-token-by-december-31-2026-577-621"
     },
     {
-      "question": "Will Variational launch a token by December 31, 2026?",
-      "yes_pct": 29.5,
-      "no_pct": 70.5,
-      "volume_24h_usd": 196357.96,
-      "liquidity_usd": 25650.33,
-      "slug": "will-variational-launch-a-token-by-december-31-2026-577-621"
+      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "yes_pct": 10.5,
+      "no_pct": 89.5,
+      "volume_24h_usd": 339677.46,
+      "liquidity_usd": 1097176.19,
+      "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
     }
   ],
   "sample_pools": [
     {
       "chain": "Ethereum",
-      "project": "brix",
-      "symbol": "WITRY",
-      "tvl_usd": 1806383.0,
-      "apy_pct": 40.93,
-      "apy_base": 40.93
-    },
-    {
-      "chain": "Ethereum",
       "project": "ember",
       "symbol": "USDC",
-      "tvl_usd": 1898745.0,
+      "tvl_usd": 1898755.0,
       "apy_pct": 39.71,
       "apy_base": 39.71
     },
     {
       "chain": "Ethereum",
-      "project": "yearn-finance",
-      "symbol": "YBOLD",
-      "tvl_usd": 9532611.0,
-      "apy_pct": 37.85,
-      "apy_base": 37.85
+      "project": "brix",
+      "symbol": "WITRY",
+      "tvl_usd": 1162715.0,
+      "apy_pct": 38.2,
+      "apy_base": 38.2
+    },
+    {
+      "chain": "Ethereum",
+      "project": "ensuro",
+      "symbol": "USDC",
+      "tvl_usd": 1381180.0,
+      "apy_pct": 37.69,
+      "apy_base": 37.69
     }
   ]
 }
