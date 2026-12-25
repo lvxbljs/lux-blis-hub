@@ -1,58 +1,58 @@
 {
-  "edge_id": "EDGE-20261224",
-  "updated_utc": "2026-12-24",
+  "edge_id": "EDGE-20261225",
+  "updated_utc": "2026-12-25",
   "markets_tracked": 12,
   "pools_tracked": 10,
   "sample_markets": [
     {
-      "question": "Boxing: Jake Paul vs. C\u00e9dric Doumb\u00e9",
-      "yes_pct": 71.5,
-      "no_pct": 28.5,
-      "volume_24h_usd": 775465.48,
-      "liquidity_usd": 1135065.9,
-      "slug": "boxing-jake-paul-vs-cedric-doumbe"
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "yes_pct": 87.5,
+      "no_pct": 12.5,
+      "volume_24h_usd": 342091.51,
+      "liquidity_usd": 1494318.34,
+      "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
     },
     {
-      "question": "Will Variational launch a token by December 31, 2026?",
-      "yes_pct": 38.3,
-      "no_pct": 61.7,
-      "volume_24h_usd": 370723.5,
-      "liquidity_usd": 34946.16,
-      "slug": "will-variational-launch-a-token-by-december-31-2026-577-621"
+      "question": "US strike on Cuba by December 31?",
+      "yes_pct": 8.6,
+      "no_pct": 91.3,
+      "volume_24h_usd": 201323.78,
+      "liquidity_usd": 95609.43,
+      "slug": "us-strike-on-cuba-by-december-31"
     },
     {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "yes_pct": 10.5,
-      "no_pct": 89.5,
-      "volume_24h_usd": 339677.46,
-      "liquidity_usd": 1097176.19,
-      "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
+      "question": "Counter-Strike: Kaleido Gaming vs Morningstar (BO3) - VOID Masters Group A",
+      "yes_pct": 49.5,
+      "no_pct": 50.5,
+      "volume_24h_usd": 142039.04,
+      "liquidity_usd": 31665.38,
+      "slug": "cs2-kg-mornin-2026-12-25"
     }
   ],
   "sample_pools": [
     {
       "chain": "Ethereum",
+      "project": "brix",
+      "symbol": "WITRY",
+      "tvl_usd": 1170417.0,
+      "apy_pct": 41.14,
+      "apy_base": 41.14
+    },
+    {
+      "chain": "Ethereum",
       "project": "ember",
       "symbol": "USDC",
-      "tvl_usd": 1898755.0,
+      "tvl_usd": 1898680.0,
       "apy_pct": 39.71,
       "apy_base": 39.71
     },
     {
       "chain": "Ethereum",
-      "project": "brix",
-      "symbol": "WITRY",
-      "tvl_usd": 1162715.0,
-      "apy_pct": 38.2,
-      "apy_base": 38.2
-    },
-    {
-      "chain": "Ethereum",
       "project": "ensuro",
       "symbol": "USDC",
-      "tvl_usd": 1381180.0,
-      "apy_pct": 37.69,
-      "apy_base": 37.69
+      "tvl_usd": 1290322.0,
+      "apy_pct": 36.53,
+      "apy_base": 36.53
     }
   ]
 }
