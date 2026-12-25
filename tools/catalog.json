@@ -250,5 +250,23 @@
     "price_usdc": 29,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-028_sosovalue_developer_skills.zip",
     "created_at": "2026-12-24 10:00"
+  },
+  {
+    "id": "TOOL-029",
+    "slug": "datamgmtnode",
+    "title": "Datamgmtnode: Encrypted Decentralized Data Sharing",
+    "tagline": "Share enterprise data securely using Datamgmtnode, a Python node featuring encrypted Kademlia DHT payloads and EVM-anchored audit hashes.",
+    "price_usdc": 19,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-029_datamgmtnode.zip",
+    "created_at": "2026-12-25 10:00"
+  },
+  {
+    "id": "TOOL-030",
+    "slug": "rpc_healthcheck",
+    "title": "Multi-Chain RPC Health Checker CLI",
+    "tagline": "Instantly monitor multi-chain RPC endpoint health and latency with this lightning-fast CLI tool, ensuring your Web3 applications never miss a beat.",
+    "price_usdc": 29,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-030_rpc_healthcheck.zip",
+    "created_at": "2026-12-25 10:00"
   }
 ]
