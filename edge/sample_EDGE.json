@@ -1,58 +1,58 @@
 {
-  "edge_id": "EDGE-20261225",
-  "updated_utc": "2026-12-25",
+  "edge_id": "EDGE-20261226",
+  "updated_utc": "2026-12-26",
   "markets_tracked": 12,
   "pools_tracked": 10,
   "sample_markets": [
     {
-      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "yes_pct": 87.5,
-      "no_pct": 12.5,
-      "volume_24h_usd": 342091.51,
-      "liquidity_usd": 1494318.34,
-      "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
-    },
-    {
       "question": "US strike on Cuba by December 31?",
-      "yes_pct": 8.6,
-      "no_pct": 91.3,
-      "volume_24h_usd": 201323.78,
-      "liquidity_usd": 95609.43,
+      "yes_pct": 17.3,
+      "no_pct": 82.7,
+      "volume_24h_usd": 545188.18,
+      "liquidity_usd": 111666.39,
       "slug": "us-strike-on-cuba-by-december-31"
     },
     {
-      "question": "Counter-Strike: Kaleido Gaming vs Morningstar (BO3) - VOID Masters Group A",
-      "yes_pct": 49.5,
-      "no_pct": 50.5,
-      "volume_24h_usd": 142039.04,
-      "liquidity_usd": 31665.38,
-      "slug": "cs2-kg-mornin-2026-12-25"
+      "question": "Will the U.S. invade Cuba in 2026?",
+      "yes_pct": 10.9,
+      "no_pct": 89.0,
+      "volume_24h_usd": 438968.42,
+      "liquidity_usd": 71226.42,
+      "slug": "will-the-us-invade-cuba-in-2026"
+    },
+    {
+      "question": "Will Liverpool FC win on 2026-12-26?",
+      "yes_pct": 64.5,
+      "no_pct": 35.5,
+      "volume_24h_usd": 406036.95,
+      "liquidity_usd": 540898.52,
+      "slug": "epl-hul-liv-2026-12-26-liv"
     }
   ],
   "sample_pools": [
     {
       "chain": "Ethereum",
-      "project": "brix",
-      "symbol": "WITRY",
-      "tvl_usd": 1170417.0,
-      "apy_pct": 41.14,
-      "apy_base": 41.14
-    },
-    {
-      "chain": "Ethereum",
       "project": "ember",
       "symbol": "USDC",
-      "tvl_usd": 1898680.0,
+      "tvl_usd": 1898813.0,
       "apy_pct": 39.71,
       "apy_base": 39.71
     },
     {
       "chain": "Ethereum",
+      "project": "brix",
+      "symbol": "WITRY",
+      "tvl_usd": 1165871.0,
+      "apy_pct": 38.57,
+      "apy_base": 38.57
+    },
+    {
+      "chain": "Ethereum",
       "project": "ensuro",
       "symbol": "USDC",
-      "tvl_usd": 1290322.0,
-      "apy_pct": 36.53,
-      "apy_base": 36.53
+      "tvl_usd": 1301308.0,
+      "apy_pct": 29.28,
+      "apy_base": 29.28
     }
   ]
 }
