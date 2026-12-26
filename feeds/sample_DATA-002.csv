@@ -1,6 +1,6 @@
 snapshot_utc,repo,language,stars,forks,open_issues,pushed_at,description,html_url
-2026-12-25,NousResearch/hermes-agent,Python,276054,63317,58959,2026-12-25T06:57:14Z,The agent that grows with you,https://github.com/NousResearch/hermes-agent
-2026-12-25,can1357/oh-my-pi,TypeScript,41956,5044,2284,2026-12-25T06:48:49Z,⌥ Coding agent with the IDE wired in. Built by Stencil Labs.,https://github.com/can1357/oh-my-pi
-2026-12-25,trycua/cua,Rust,37051,2818,1533,2026-12-25T06:57:02Z,"Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",https://github.com/trycua/cua
-2026-12-25,QwenLM/qwen-code,TypeScript,31569,3661,2583,2026-12-25T06:59:25Z,"Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",https://github.com/QwenLM/qwen-code
-2026-12-25,genspark-ai/genoffice,TypeScript,15894,2110,132,2026-12-25T06:47:24Z,"Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and C",https://github.com/genspark-ai/genoffice
+2026-12-26,NousResearch/hermes-agent,Python,276292,63424,59110,2026-12-26T06:48:28Z,The agent that grows with you,https://github.com/NousResearch/hermes-agent
+2026-12-26,siyuan-note/siyuan,TypeScript,47842,3182,13,2026-12-26T06:45:50Z,"An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",https://github.com/siyuan-note/siyuan
+2026-12-26,QwenLM/qwen-code,TypeScript,31589,3668,2576,2026-12-26T06:58:09Z,"Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",https://github.com/QwenLM/qwen-code
+2026-12-26,zenstory-ai/oh-story,JavaScript,9853,1365,14,2026-12-26T06:53:30Z,网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels,https://github.com/zenstory-ai/oh-story
+2026-12-26,SunWeb3Sec/DeFiHackLabs,Solidity,6897,1501,7,2026-12-26T03:01:04Z,Reproduce DeFi hacked incidents using Foundry.,https://github.com/SunWeb3Sec/DeFiHackLabs

@@ -1,6 +1,6 @@
 snapshot_utc,platform,program_name,handle,managed,in_scope_count,wildcard_domains,url
-2026-12-25,HackerOne,Omarchy,omarchy,0,1,,https://hackerone.com/omarchy
-2026-12-25,HackerOne,d-you App & German EUDI Wallet Ecosystem,common_codes,1,12,,https://hackerone.com/common_codes
-2026-12-25,HackerOne,Wolt,wolt,1,12,*.wolt.com,https://hackerone.com/wolt
-2026-12-25,HackerOne,Agoda Public,agoda-public,1,3,,https://hackerone.com/agoda-public
-2026-12-25,HackerOne,Live Nation,live_nation,1,25,,https://hackerone.com/live_nation
+2026-12-26,HackerOne,Omarchy,omarchy,0,1,,https://hackerone.com/omarchy
+2026-12-26,HackerOne,d-you App & German EUDI Wallet Ecosystem,common_codes,1,12,,https://hackerone.com/common_codes
+2026-12-26,HackerOne,Wolt,wolt,1,12,*.wolt.com,https://hackerone.com/wolt
+2026-12-26,HackerOne,Agoda Public,agoda-public,1,3,,https://hackerone.com/agoda-public
+2026-12-26,HackerOne,Live Nation,live_nation,1,25,,https://hackerone.com/live_nation

@@ -8,8 +8,8 @@
       "slug": "defi_tvl_velocity",
       "title": "DeFi Protocol TVL & 7d Momentum Feed",
       "records": 100,
-      "historical_rows": 2400,
-      "historical_days": 24,
+      "historical_rows": 2500,
+      "historical_days": 25,
       "columns": [
         "snapshot_utc",
         "name",
@@ -24,16 +24,16 @@
       "sample_csv": "sample_DATA-001.csv",
       "price_onetime_usdc": 29,
       "price_monthly_usdc": 49,
-      "zip_file": "DATA-001_defi_tvl_velocity_2026-12-25.zip",
-      "updated_utc": "2026-12-25"
+      "zip_file": "DATA-001_defi_tvl_velocity_2026-12-26.zip",
+      "updated_utc": "2026-12-26"
     },
     {
       "feed_id": "DATA-002",
       "slug": "ai_web3_repo_velocity",
       "title": "AI Agent & Web3 GitHub Repository Velocity Feed",
-      "records": 40,
-      "historical_rows": 1166,
-      "historical_days": 23,
+      "records": 54,
+      "historical_rows": 1220,
+      "historical_days": 24,
       "columns": [
         "snapshot_utc",
         "repo",
@@ -48,16 +48,16 @@
       "sample_csv": "sample_DATA-002.csv",
       "price_onetime_usdc": 19,
       "price_monthly_usdc": 39,
-      "zip_file": "DATA-002_ai_web3_repo_velocity_2026-12-25.zip",
-      "updated_utc": "2026-12-25"
+      "zip_file": "DATA-002_ai_web3_repo_velocity_2026-12-26.zip",
+      "updated_utc": "2026-12-26"
     },
     {
       "feed_id": "DATA-003",
       "slug": "active_bounty_scopes",
       "title": "Verified Paid Bug Bounty & Wildcard Scope Feed",
       "records": 140,
-      "historical_rows": 2740,
-      "historical_days": 22,
+      "historical_rows": 2880,
+      "historical_days": 23,
       "columns": [
         "snapshot_utc",
         "platform",
@@ -71,8 +71,8 @@
       "sample_csv": "sample_DATA-003.csv",
       "price_onetime_usdc": 29,
       "price_monthly_usdc": 59,
-      "zip_file": "DATA-003_active_bounty_scopes_2026-12-25.zip",
-      "updated_utc": "2026-12-25"
+      "zip_file": "DATA-003_active_bounty_scopes_2026-12-26.zip",
+      "updated_utc": "2026-12-26"
     }
   ]
 }
