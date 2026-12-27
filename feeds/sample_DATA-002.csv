@@ -1,6 +1,6 @@
 snapshot_utc,repo,language,stars,forks,open_issues,pushed_at,description,html_url
-2026-12-26,NousResearch/hermes-agent,Python,276292,63424,59110,2026-12-26T06:48:28Z,The agent that grows with you,https://github.com/NousResearch/hermes-agent
-2026-12-26,siyuan-note/siyuan,TypeScript,47842,3182,13,2026-12-26T06:45:50Z,"An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",https://github.com/siyuan-note/siyuan
-2026-12-26,QwenLM/qwen-code,TypeScript,31589,3668,2576,2026-12-26T06:58:09Z,"Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",https://github.com/QwenLM/qwen-code
-2026-12-26,zenstory-ai/oh-story,JavaScript,9853,1365,14,2026-12-26T06:53:30Z,网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels,https://github.com/zenstory-ai/oh-story
-2026-12-26,SunWeb3Sec/DeFiHackLabs,Solidity,6897,1501,7,2026-12-26T03:01:04Z,Reproduce DeFi hacked incidents using Foundry.,https://github.com/SunWeb3Sec/DeFiHackLabs
+2026-12-27,NousResearch/hermes-agent,Python,276511,63516,59296,2026-12-27T06:58:29Z,The agent that grows with you,https://github.com/NousResearch/hermes-agent
+2026-12-27,can1357/oh-my-pi,TypeScript,42054,5069,2421,2026-12-27T06:42:24Z,⌥ Coding agent with the IDE wired in. Built by Stencil Labs.,https://github.com/can1357/oh-my-pi
+2026-12-27,trycua/cua,Rust,37173,2834,1049,2026-12-27T06:58:40Z,"Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",https://github.com/trycua/cua
+2026-12-27,makecindy/cindy,TypeScript,11632,1641,3257,2026-12-27T06:59:19Z,Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。,https://github.com/makecindy/cindy
+2026-12-27,simplexai-labs/linger,TypeScript,7235,639,248,2026-12-27T06:50:54Z,Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient mod,https://github.com/simplexai-labs/linger
