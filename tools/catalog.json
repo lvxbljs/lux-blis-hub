@@ -304,5 +304,23 @@
     "price_usdc": 29,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-034_crypto_scanner_bot.zip",
     "created_at": "2026-12-27 10:00"
+  },
+  {
+    "id": "TOOL-035",
+    "slug": "verifyproceed",
+    "title": "Instant Execution Guard CLI Tool",
+    "tagline": "Secure your CLI DeFi agent with sub-300ms binary verdicts via x402 for just $0.001 USDC using the Instant Execution Guard CLI.",
+    "price_usdc": 19,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-035_verifyproceed.zip",
+    "created_at": "2026-12-28 10:00"
+  },
+  {
+    "id": "TOOL-036",
+    "slug": "xian_wallet_cli",
+    "title": "Xian Wallet CLI Tool",
+    "tagline": "Manage your Xian crypto directly from the command line with a powerful terminal wallet built for both everyday users and autonomous agents.",
+    "price_usdc": 29,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-036_xian_wallet_cli.zip",
+    "created_at": "2026-12-28 10:00"
   }
 ]
