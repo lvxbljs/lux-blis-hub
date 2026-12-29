@@ -322,5 +322,23 @@
     "price_usdc": 29,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-036_xian_wallet_cli.zip",
     "created_at": "2026-12-28 10:00"
+  },
+  {
+    "id": "TOOL-037",
+    "slug": "perpscope_research",
+    "title": "PerpScope: HYPE ASTER Growth Tracker",
+    "tagline": "PerpScope tracks HYPE and ASTER protocol growth, token economics, historical comparisons, ecosystem adoption, and source-backed evidence in one dashboard.",
+    "price_usdc": 19,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-037_perpscope_research.zip",
+    "created_at": "2026-12-29 13:33"
+  },
+  {
+    "id": "TOOL-038",
+    "slug": "wallet_wrapped",
+    "title": "Wallet Wrapped Crypto Analytics CLI",
+    "tagline": "Unlock your ultimate crypto recap with Wallet Wrapped: get net worth, DeFi positions, diversification scores, and your wallet persona instantly!",
+    "price_usdc": 29,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-038_wallet_wrapped.zip",
+    "created_at": "2026-12-29 13:33"
   }
 ]
