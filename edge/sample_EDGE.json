@@ -1,58 +1,58 @@
 {
-  "edge_id": "EDGE-20261227",
-  "updated_utc": "2026-12-27",
+  "edge_id": "EDGE-20261229",
+  "updated_utc": "2026-12-29",
   "markets_tracked": 12,
   "pools_tracked": 10,
   "sample_markets": [
     {
-      "question": "US strike on Cuba by December 31?",
-      "yes_pct": 13.2,
-      "no_pct": 86.9,
-      "volume_24h_usd": 964937.67,
-      "liquidity_usd": 152405.57,
-      "slug": "us-strike-on-cuba-by-december-31"
+      "question": "Israel military action against Lebanon on December 29?",
+      "yes_pct": 43.5,
+      "no_pct": 56.5,
+      "volume_24h_usd": 697493.29,
+      "liquidity_usd": 2969.86,
+      "slug": "israel-military-action-against-lebanon-on-december-29"
     },
     {
-      "question": "Will Chelsea FC win on 2026-12-27?",
-      "yes_pct": 58.5,
-      "no_pct": 41.5,
-      "volume_24h_usd": 173585.08,
-      "liquidity_usd": 541181.66,
-      "slug": "epl-cov-che-2026-12-27-che"
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "yes_pct": 86.5,
+      "no_pct": 13.5,
+      "volume_24h_usd": 669110.39,
+      "liquidity_usd": 889309.23,
+      "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
     },
     {
-      "question": "Spread: Panthers (-2.5)",
-      "yes_pct": 54.5,
-      "no_pct": 45.5,
-      "volume_24h_usd": 162766.68,
-      "liquidity_usd": 510806.63,
-      "slug": "nfl-car-pit-2026-12-27-spread-away-2pt5"
+      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "yes_pct": 12.5,
+      "no_pct": 87.5,
+      "volume_24h_usd": 548295.62,
+      "liquidity_usd": 999199.54,
+      "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
     }
   ],
   "sample_pools": [
     {
       "chain": "Ethereum",
-      "project": "royco-v2",
-      "symbol": "JRROYAPYUSD",
-      "tvl_usd": 1188609.0,
-      "apy_pct": 45.65,
-      "apy_base": 45.65
-    },
-    {
-      "chain": "Ethereum",
-      "project": "ember",
-      "symbol": "USDC",
-      "tvl_usd": 1898775.0,
-      "apy_pct": 39.71,
-      "apy_base": 39.71
-    },
-    {
-      "chain": "Ethereum",
       "project": "brix",
       "symbol": "WITRY",
-      "tvl_usd": 1164880.0,
-      "apy_pct": 38.57,
-      "apy_base": 38.57
+      "tvl_usd": 1167024.0,
+      "apy_pct": 39.51,
+      "apy_base": 39.51
+    },
+    {
+      "chain": "Ethereum",
+      "project": "ensuro",
+      "symbol": "USDC",
+      "tvl_usd": 1299703.0,
+      "apy_pct": 35.84,
+      "apy_base": 35.84
+    },
+    {
+      "chain": "Ethereum",
+      "project": "pendle-v2",
+      "symbol": "SUSDFR",
+      "tvl_usd": 4791960.0,
+      "apy_pct": 27.52,
+      "apy_base": 27.52
     }
   ]
 }
