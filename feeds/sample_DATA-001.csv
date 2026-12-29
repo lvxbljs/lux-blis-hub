@@ -1,6 +1,6 @@
 snapshot_utc,name,symbol,category,chain,tvl_usd,change_1d_pct,change_7d_pct,url
-2026-12-27,Binance CEX,BNB,CEX,Multi-Chain,99674705789.77,0.07,2.18,https://www.binance.com
-2026-12-27,OKX,OKB,CEX,Multi-Chain,24994251092.26,0.26,1.06,https://www.okx.com
-2026-12-27,Lido Liquid Staking,LDO,Liquid Staking,Multi-Chain,15186311580.94,1.1,1.99,https://lido.fi/
-2026-12-27,Aave V3,AAVE,Lending,Multi-Chain,12967348584.57,0.69,2.13,https://aave.com
-2026-12-27,Bybit,-,CEX,Multi-Chain,12635994812.33,-0.1,1.3,https://www.bybit.com
+2026-12-29,Binance CEX,BNB,CEX,Multi-Chain,99147657646.58,0.83,4.31,https://www.binance.com
+2026-12-29,OKX,OKB,CEX,Multi-Chain,24699367387.7,-0.03,2.31,https://www.okx.com
+2026-12-29,Lido Liquid Staking,LDO,Liquid Staking,Multi-Chain,15110073570.88,1.41,7.95,https://lido.fi/
+2026-12-29,Aave V3,AAVE,Lending,Multi-Chain,12875250093.27,-1.11,6.75,https://aave.com
+2026-12-29,Bybit,-,CEX,Multi-Chain,12545484827.23,0.39,2.47,https://www.bybit.com
