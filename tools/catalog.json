@@ -340,5 +340,23 @@
     "price_usdc": 29,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-038_wallet_wrapped.zip",
     "created_at": "2026-12-29 13:33"
+  },
+  {
+    "id": "TOOL-039",
+    "slug": "sunverdir",
+    "title": "Civic DAO Local Revitalization CLI",
+    "tagline": "Civic DAO CLI equips Okayama's Policy Entrepreneur CIO to drive AX and SX revitalization via Python, web3 DAO, and Civic.",
+    "price_usdc": 19,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-039_sunverdir.zip",
+    "created_at": "2026-12-30 10:00"
+  },
+  {
+    "id": "TOOL-040",
+    "slug": "crypto_mcp_server_by_corax_c",
+    "title": "Corax Hedge Fund CLI Engine",
+    "tagline": "Corax Hedge Fund CLI Engine is an autonomous CLI orchestrator featuring multi-agent consensus and transparent Proof-of-Brain logging for ultimate trading intelligence.",
+    "price_usdc": 29,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-040_crypto_mcp_server_by_corax_c.zip",
+    "created_at": "2026-12-30 10:00"
   }
 ]
