@@ -1,32 +1,32 @@
 {
-  "edge_id": "EDGE-20261229",
-  "updated_utc": "2026-12-29",
+  "edge_id": "EDGE-20261230",
+  "updated_utc": "2026-12-30",
   "markets_tracked": 12,
   "pools_tracked": 10,
   "sample_markets": [
     {
-      "question": "Israel military action against Lebanon on December 29?",
-      "yes_pct": 43.5,
-      "no_pct": 56.5,
-      "volume_24h_usd": 697493.29,
-      "liquidity_usd": 2969.86,
-      "slug": "israel-military-action-against-lebanon-on-december-29"
-    },
-    {
       "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "yes_pct": 86.5,
-      "no_pct": 13.5,
-      "volume_24h_usd": 669110.39,
-      "liquidity_usd": 889309.23,
+      "yes_pct": 87.5,
+      "no_pct": 12.5,
+      "volume_24h_usd": 507869.23,
+      "liquidity_usd": 1302881.48,
       "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
     },
     {
       "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "yes_pct": 12.5,
-      "no_pct": 87.5,
-      "volume_24h_usd": 548295.62,
-      "liquidity_usd": 999199.54,
+      "yes_pct": 11.5,
+      "no_pct": 88.5,
+      "volume_24h_usd": 180500.63,
+      "liquidity_usd": 1045711.6,
       "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505"
+    },
+    {
+      "question": "Will OpenAI have the best AI model at the end of December 2026?",
+      "yes_pct": 91.2,
+      "no_pct": 8.8,
+      "volume_24h_usd": 129161.57,
+      "liquidity_usd": 65574.82,
+      "slug": "will-openai-have-the-best-ai-model-at-the-end-of-december-2026"
     }
   ],
   "sample_pools": [
@@ -34,23 +34,23 @@
       "chain": "Ethereum",
       "project": "brix",
       "symbol": "WITRY",
-      "tvl_usd": 1167024.0,
-      "apy_pct": 39.51,
-      "apy_base": 39.51
+      "tvl_usd": 1167417.0,
+      "apy_pct": 39.63,
+      "apy_base": 39.63
     },
     {
       "chain": "Ethereum",
       "project": "ensuro",
       "symbol": "USDC",
-      "tvl_usd": 1299703.0,
-      "apy_pct": 35.84,
-      "apy_base": 35.84
+      "tvl_usd": 1303077.0,
+      "apy_pct": 27.77,
+      "apy_base": 27.77
     },
     {
       "chain": "Ethereum",
       "project": "pendle-v2",
       "symbol": "SUSDFR",
-      "tvl_usd": 4791960.0,
+      "tvl_usd": 4794850.0,
       "apy_pct": 27.52,
       "apy_base": 27.52
     }
