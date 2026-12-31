@@ -1,6 +1,6 @@
 snapshot_utc,repo,language,stars,forks,open_issues,pushed_at,description,html_url
-2026-12-30,NousResearch/hermes-agent,Python,277717,63861,58179,2026-12-30T06:59:04Z,The agent that grows with you,https://github.com/NousResearch/hermes-agent
-2026-12-30,career-ops-hq/career-ops,JavaScript,91629,16497,877,2026-12-30T06:55:24Z,"Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV,",https://github.com/career-ops-hq/career-ops
-2026-12-30,HKUDS/Vibe-Trading,Python,44913,6999,141,2026-12-30T06:48:04Z,"""Vibe-Trading: Your Personal Trading Agent""",https://github.com/HKUDS/Vibe-Trading
-2026-12-30,can1357/oh-my-pi,TypeScript,42230,5109,2682,2026-12-30T06:55:49Z,⌥ Coding agent with the IDE wired in. Built by Stencil Labs.,https://github.com/can1357/oh-my-pi
-2026-12-30,trycua/cua,Rust,37412,2858,1095,2026-12-30T06:59:20Z,"Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",https://github.com/trycua/cua
+2026-12-31,NousResearch/hermes-agent,Python,278390,63972,57693,2026-12-31T06:59:43Z,The agent that grows with you,https://github.com/NousResearch/hermes-agent
+2026-12-31,career-ops-hq/career-ops,JavaScript,91848,16542,905,2026-12-31T06:59:09Z,"Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV,",https://github.com/career-ops-hq/career-ops
+2026-12-31,trycua/cua,Rust,37477,2867,883,2026-12-31T06:57:42Z,"Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",https://github.com/trycua/cua
+2026-12-31,EKKOLearnAI/ekko-studio,TypeScript,12192,1514,662,2026-12-31T06:56:11Z,"Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",https://github.com/EKKOLearnAI/ekko-studio
+2026-12-31,omnigent-ai/omnigent,Python,11994,2069,3025,2026-12-31T06:58:56Z,"Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies a",https://github.com/omnigent-ai/omnigent
