@@ -78,5 +78,13 @@
     "meta": "Technical analysis on formally verified Wasm compilation, Hyperliquid liquidity trends, and custom Web3 data feeds for quantitative researchers.",
     "html_file": "news-010_formally-verified-wasm-runtimes-meet-hyperliq.html",
     "body_html": "<h2>Key Signals</h2>\n<p>Recent research published on arXiv (2612.42643) introduces a fast, formally verified WebAssembly (W</p>\n<h2>Trading Liquidity Partner</h2>\n<p>Trade Base L2 &amp; emerging tokens on MEXC (Invite Code: <b>4FpNu</b>): https://s.mexc.com/referral/6Aht1J1mN0</p>\n<hr>\n<p>Sponsor an upcoming issue for $49 USDC on Base (<code>0x91C208C20a46D0Ac52edE3C545456cAD6304c6bA</code>) \u2014 email <code>luxblis@gmail.com</code> with subject <code>SPONSOR &lt;0x_TX_HASH&gt;</code>.</p>\n<p>Best regards,</p>\n<p>Lux Blis</p>"
+  },
+  {
+    "issue_id": "NEWS-011",
+    "date_utc": "2026-12-31",
+    "headline": "Post-Quantum Crypto Transitions, Metadata Vulnerabilities, and Privacy L1 Velocity",
+    "meta": "Quantitative analysis of NIST post-quantum migrations, network metadata leaks, Ladybird C++ engine builds, and Zcash/Starknet execution trends.",
+    "html_file": "news-011_post-quantum-crypto-transitions-metadata-vuln.html",
+    "body_html": "<h2>Key Signals</h2>\n<li>NIST Cryptographic Transitions:** NIST has published updated cryptographic transition roadmaps, mandating the systemic deprec</li>\n<h2>Trading Liquidity Partner</h2>\n<p>Trade Base L2 &amp; emerging tokens on MEXC (Invite Code: <b>4FpNu</b>): https://s.mexc.com/referral/6Aht1J1mN0</p>\n<hr>\n<p>Sponsor an upcoming issue for $49 USDC on Base (<code>0x91C208C20a46D0Ac52edE3C545456cAD6304c6bA</code>) \u2014 email <code>luxblis@gmail.com</code> with subject <code>SPONSOR &lt;0x_TX_HASH&gt;</code>.</p>\n<p>Best regards,</p>\n<p>Lux Blis</p>"
   }
 ]
