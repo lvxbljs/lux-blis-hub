@@ -358,5 +358,23 @@
     "price_usdc": 29,
     "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-040_crypto_mcp_server_by_corax_c.zip",
     "created_at": "2026-12-30 10:00"
+  },
+  {
+    "id": "TOOL-041",
+    "slug": "gpolnft",
+    "title": "GPOLNFT: Web3 Portfolio CLI Tool",
+    "tagline": "Supercharge your GitHub README with GPOLNFT, the ultimate CLI tool showcasing Web3, DeFi, and Deterministic CLI portfolios instantly.",
+    "price_usdc": 19,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-041_gpolnft.zip",
+    "created_at": "2026-12-31 10:00"
+  },
+  {
+    "id": "TOOL-042",
+    "slug": "bounty_finder_bot",
+    "title": "Web3 Bounty Finder CLI Tool",
+    "tagline": "Instantly discover and capture lucrative crypto security bounties across public Web3 platforms with our automated command-line tool.",
+    "price_usdc": 29,
+    "zip_path": "C:\\Users\\lvxbljs\\ai-agent\\deliverables\\03_micro_tools\\TOOL-042_bounty_finder_bot.zip",
+    "created_at": "2026-12-31 10:00"
   }
 ]
